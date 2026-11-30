@@ -1,6 +1,6 @@
 {
   "custom_domain_included": false,
-  "file_count": 164053,
+  "file_count": 164054,
   "files": [
     {
       "bytes": 1411,
@@ -11,6 +11,11 @@
       "bytes": 0,
       "path": ".nojekyll",
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 5352,
+      "path": "CapitalSignal/data/history/status.json",
+      "sha256": "7a477b8a13674f58d443d73493706712cf54603ef377a4782a78343441a7d861"
     },
     {
       "bytes": 2436,
@@ -820271,5 +820276,5 @@
   "portable_root_references_rewritten": 47634,
   "raw_sec_archives_included": false,
   "schema_version": 1,
-  "total_bytes": 2368110771
+  "total_bytes": 2368116123
 }
