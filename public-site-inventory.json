@@ -820228,9 +820228,9 @@
       "sha256": "f8f6864649e394a8619640db558bad672e0830aaeb570e86cc11cf52166d6d70"
     },
     {
-      "bytes": 730407,
+      "bytes": 731964,
       "path": "CapitalSignal/spotlight/investors/index.html",
-      "sha256": "1d7a0c67fe3dd0384c9d9b0bef58dc60128658f8b4134f377f6787f0d6395b73"
+      "sha256": "b8a5dbff18363ac7407c83caa7168bd6da2738da4f061886833bbcdfaedf7c14"
     },
     {
       "bytes": 3171,
@@ -820281,5 +820281,5 @@
   "portable_root_references_rewritten": 47639,
   "raw_sec_archives_included": false,
   "schema_version": 1,
-  "total_bytes": 2368128872
+  "total_bytes": 2368130429
 }
