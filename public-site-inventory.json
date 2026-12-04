@@ -1,6 +1,6 @@
 {
   "custom_domain_included": false,
-  "file_count": 164065,
+  "file_count": 164066,
   "files": [
     {
       "bytes": 1411,
@@ -13,14 +13,19 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
-      "bytes": 5357,
+      "bytes": 5615,
       "path": "CapitalSignal/data/history/status.json",
-      "sha256": "2b53135adc5dfbee5ec9bc94047ddf7c859ffe57b4c14e37d503a9bed0a31f87"
+      "sha256": "bdb8085e2db1487bb117e4c4329b178d100172a98a94f24d2ffa84430a8f8f36"
     },
     {
       "bytes": 136,
       "path": "CapitalSignal/spotlight/investors/manifest.json",
       "sha256": "0bdd671219b293a2d7b69fc35aa5e66c63886a26816474d3b41a9ed847f6983e"
+    },
+    {
+      "bytes": 6192,
+      "path": "CapitalSignal/activism/13d-monitor/index.html",
+      "sha256": "bc10013e9d3c05a72dacc60c817757ead8dcdcbde3900539a56b4f0a6a2d6ef3"
     },
     {
       "bytes": 2436,
@@ -150923,29 +150928,29 @@
       "sha256": "9b9bbe42527fa7313afd6c30e9c567216a8034023cef87840707a7d2e557ae81"
     },
     {
-      "bytes": 7495,
+      "bytes": 7772,
       "path": "CapitalSignal/index.html",
-      "sha256": "b98c325f9bb12054fabb5dd20f8212a13dd5ce4e314725f11e8ed79797408e03"
+      "sha256": "8ddf370b604c243064072649821a41b68427ef678a363d7582e71c2eed190a91"
     },
     {
-      "bytes": 4244,
+      "bytes": 7902,
       "path": "CapitalSignal/investor-sustainability/evidence.json",
-      "sha256": "f1f98c68772453cb3700888422bb300a52c02954963218d2a59369df8795f401"
+      "sha256": "32a0dacab5ad3ec09e4bdfc31110fc6ccf077dad1aced2117a2f462291320fee"
     },
     {
-      "bytes": 2443,
+      "bytes": 2703,
       "path": "CapitalSignal/investor-sustainability/index.html",
-      "sha256": "460ad57d4e286847efe65d3a3b35c9e38f3999c1af5ca659c8b004dc30c2ad15"
+      "sha256": "c356f36c4c6c6db64c1ab297babc2e24cb26bdf8d7af707616b77d4a89cec3e6"
     },
     {
-      "bytes": 3117,
+      "bytes": 3531,
       "path": "CapitalSignal/investor-sustainability/site.css",
-      "sha256": "1c6b1dd76637c7ab6d320462e96d5ffba8b577c78b8901d214c818ce5f0767b4"
+      "sha256": "63005fdb0b83a716af9c3c4f25cf6806467f564e89f9d2d8cdf1814595861b64"
     },
     {
-      "bytes": 4133,
+      "bytes": 7175,
       "path": "CapitalSignal/investor-sustainability/site.js",
-      "sha256": "f8bd8f74add4b4edb92053dce4e1ba63ff48f501286c4802019a23fe185ef2ca"
+      "sha256": "b285467288e41e3c89771addf51c455fa3d1840969c2147deae979c9f38f8fcf"
     },
     {
       "bytes": 4962,
@@ -820328,8 +820333,8 @@
       "sha256": "efa90d8e118a1a17e298c40e0ad046d5e8285df2f1443e1c882d695c17550ceb"
     }
   ],
-  "portable_root_references_rewritten": 47650,
+  "portable_root_references_rewritten": 47655,
   "raw_sec_archives_included": false,
   "schema_version": 1,
-  "total_bytes": 2376552744
+  "total_bytes": 2376566845
 }
