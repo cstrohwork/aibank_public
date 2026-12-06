@@ -150978,9 +150978,9 @@
       "sha256": "551530cdbff6387ea3a7a76ace035662c8dd3468a12f259544382d2699f4df44"
     },
     {
-      "bytes": 7893,
+      "bytes": 8876,
       "path": "CapitalSignal/fundamentals/workspace.js",
-      "sha256": "bedd8824c147e7eca10e692ef89d779dfef16a86aea3828f957a4156506adc41"
+      "sha256": "b4fd4a6b4e1c557fb45a3d38494ac5e96edb1d0df128101f42a1e4be5f3ce299"
     },
     {
       "bytes": 7772,
@@ -820391,5 +820391,5 @@
   "portable_root_references_rewritten": 47655,
   "raw_sec_archives_included": false,
   "schema_version": 1,
-  "total_bytes": 2377250805
+  "total_bytes": 2377251788
 }
