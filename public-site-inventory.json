@@ -15,7 +15,7 @@
     {
       "bytes": 5359,
       "path": "CapitalSignal/data/history/status.json",
-      "sha256": "4446599450ed822741429a4334f3270b33e389eb1ca4bf9399b9c4546c229b90"
+      "sha256": "c10975528cb136fc1c854655788e99394cc4dce3aeade0b8a352b23b4fdfbaa2"
     },
     {
       "bytes": 136,
@@ -820308,9 +820308,9 @@
       "sha256": "f8f6864649e394a8619640db558bad672e0830aaeb570e86cc11cf52166d6d70"
     },
     {
-      "bytes": 7702309,
+      "bytes": 7702369,
       "path": "CapitalSignal/spotlight/investors/discover.json",
-      "sha256": "0cb020553300767f7286a702978375c00d673f5ebf6dc6183dda7ca836d742a8"
+      "sha256": "4c5ef17aa0df58b4484a224efa335370d3627df7662f804e2845333f6f2451b1"
     },
     {
       "bytes": 11720,
@@ -820391,5 +820391,5 @@
   "portable_root_references_rewritten": 47655,
   "raw_sec_archives_included": false,
   "schema_version": 1,
-  "total_bytes": 2377251788
+  "total_bytes": 2377251848
 }
