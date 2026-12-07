@@ -151028,9 +151028,9 @@
       "sha256": "daf9b6755f80e73a9af22a73b834cb0d413ea52b59835ca3e0c5c254e8349d6f"
     },
     {
-      "bytes": 8929,
+      "bytes": 9013,
       "path": "CapitalSignal/ownership/index.html",
-      "sha256": "83bf3f30b92069a1a83ce581144983ed34eef43a253e709b584cc0d7ae35f980"
+      "sha256": "b8aa3a7c0cb0527629ee01241525231a563db4291f085ae73d734c5c1d61e811"
     },
     {
       "bytes": 11451,
@@ -820391,5 +820391,5 @@
   "portable_root_references_rewritten": 47655,
   "raw_sec_archives_included": false,
   "schema_version": 1,
-  "total_bytes": 2377522829
+  "total_bytes": 2377522913
 }
