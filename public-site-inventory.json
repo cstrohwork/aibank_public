@@ -1,6 +1,6 @@
 {
   "custom_domain_included": false,
-  "file_count": 164103,
+  "file_count": 164106,
   "files": [
     {
       "bytes": 1594,
@@ -13,9 +13,9 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
-      "bytes": 5344,
+      "bytes": 5465,
       "path": "CapitalSignal/data/history/status.json",
-      "sha256": "d94053af6ff6c322f3d3e20225f7a256e2ee57cd730c37fcc970d7f275a12191"
+      "sha256": "04311446ab4bff288ca120ffa83d3cfaebfbe2ae860df8bb54fd1be6cdae5892"
     },
     {
       "bytes": 136,
@@ -151156,6 +151156,21 @@
       "bytes": 8023,
       "path": "CapitalSignal/model/model.js",
       "sha256": "daf9b6755f80e73a9af22a73b834cb0d413ea52b59835ca3e0c5c254e8349d6f"
+    },
+    {
+      "bytes": 3482,
+      "path": "CapitalSignal/ownership/data/AAPL.json",
+      "sha256": "d0e7ca894ffeca872ee0256d1c27592a299f4153674e60f98d9cd9d05b136323"
+    },
+    {
+      "bytes": 2081,
+      "path": "CapitalSignal/ownership/data/KDP.json",
+      "sha256": "7b743abcb8303aa171ee2a42afd9f86f0bbd6f351baf2b9b6f437de408a7c7f6"
+    },
+    {
+      "bytes": 3493,
+      "path": "CapitalSignal/ownership/data/NVDA.json",
+      "sha256": "66774b42bfa8b4d64f87c2cd00afcb6c74522f9646f072571a7c9dec43648de4"
     },
     {
       "bytes": 9013,
@@ -820521,5 +820536,5 @@
   "portable_root_references_rewritten": 47655,
   "raw_sec_archives_included": false,
   "schema_version": 1,
-  "total_bytes": 2381503870
+  "total_bytes": 2381513047
 }
