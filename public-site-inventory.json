@@ -1,6 +1,6 @@
 {
   "custom_domain_included": false,
-  "file_count": 164106,
+  "file_count": 164109,
   "files": [
     {
       "bytes": 1594,
@@ -13,9 +13,9 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
-      "bytes": 5473,
+      "bytes": 5728,
       "path": "CapitalSignal/data/history/status.json",
-      "sha256": "74d69439198d80a647bb025cda67af30c541550f8800fa2224aca4ed31966d49"
+      "sha256": "c611c6bd3e3c75750da5c68d1633f3336ec8ab47d9e2a630661b77ecebe2a072"
     },
     {
       "bytes": 136,
@@ -151173,9 +151173,24 @@
       "sha256": "66774b42bfa8b4d64f87c2cd00afcb6c74522f9646f072571a7c9dec43648de4"
     },
     {
-      "bytes": 9013,
+      "bytes": 775777,
+      "path": "CapitalSignal/ownership/data/reported-holdings.json",
+      "sha256": "898b001fb0853a6f5bea6bcaf7dd53270e9667dd3608fb78e42e87744c4f0582"
+    },
+    {
+      "bytes": 4392,
+      "path": "CapitalSignal/ownership/explorer.html",
+      "sha256": "acca8df80509a8a442d24851f0ca7ab9d200bad38f03cda9a55194dcbdc88733"
+    },
+    {
+      "bytes": 7762,
+      "path": "CapitalSignal/ownership/explorer.js",
+      "sha256": "ebc8a46eb23e558aacbfa056fa176557df3a90493cb0041d588a94148139a780"
+    },
+    {
+      "bytes": 9220,
       "path": "CapitalSignal/ownership/index.html",
-      "sha256": "b8aa3a7c0cb0527629ee01241525231a563db4291f085ae73d734c5c1d61e811"
+      "sha256": "6b458dda1ca4ab8999765b939d0a9d5987ee9541551f8cbc665bb742ba628fea"
     },
     {
       "bytes": 11451,
@@ -820536,5 +820551,5 @@
   "portable_root_references_rewritten": 47655,
   "raw_sec_archives_included": false,
   "schema_version": 1,
-  "total_bytes": 2381851922
+  "total_bytes": 2382640315
 }
