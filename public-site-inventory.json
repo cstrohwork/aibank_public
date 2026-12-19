@@ -15,7 +15,7 @@
     {
       "bytes": 5344,
       "path": "CapitalSignal/data/history/status.json",
-      "sha256": "f22a9e0291a34679f15179675f0aa5cfa6fe3238f214a7f1e17f3febff93f04e"
+      "sha256": "389ae4078eeb7f22f48b87b5a1a0130406b69a8ca360b764ccbaa6377734eb3e"
     },
     {
       "bytes": 136,
@@ -138115,22 +138115,22 @@
     {
       "bytes": 107313,
       "path": "CapitalSignal/data/fundamentals/filed_statements/0000064040.json",
-      "sha256": "c5eb31a22ea80b0ead467b8f9aa63f71007cc13862eb322ee74d095811280c97"
+      "sha256": "d155a535b41be22f5176d988ba255dce0a1c00e1ca7708b6e8703be68799ac03"
     },
     {
       "bytes": 93836,
       "path": "CapitalSignal/data/fundamentals/filed_statements/0000320193.json",
-      "sha256": "d4051e6dd28a17156acb92c7b728816e4a2347627e8b341cccdd35860e82050c"
+      "sha256": "1573891627483a4b48e4b88c17cf575eb8a331ddf519c5c0525840016b499a2d"
     },
     {
       "bytes": 92092,
       "path": "CapitalSignal/data/fundamentals/filed_statements/0001045810.json",
-      "sha256": "0ef6f62180622481a1da9cf80aaa2738f78868a11ccdfac351267580213a9b97"
+      "sha256": "a2b30f750d92f42056a002930744613f43e7a78ade254cf1a53a4b1648effdf4"
     },
     {
       "bytes": 126414,
       "path": "CapitalSignal/data/fundamentals/filed_statements/0001418135.json",
-      "sha256": "73aa2d137ed349ef1a3144dca05ac7055c49fe4391b95ee2eb3a0aef604a6079"
+      "sha256": "5471a75b90564b4fcec6fd8b1c92455d467b5a0b19d00a37014c0efc4c10a920"
     },
     {
       "bytes": 15610,
@@ -151118,9 +151118,9 @@
       "sha256": "94c7fb9720495c8d49267d83216b4209ffca86b94f9fdc851353952313a1d428"
     },
     {
-      "bytes": 7294,
+      "bytes": 7292,
       "path": "CapitalSignal/data/fundamentals/status.json",
-      "sha256": "75706ba36a72920d8f195e52a8d29567b591b503c34cd46c9170bf090a8f2a35"
+      "sha256": "d82e777fb8bd5954e15579947cf55d68e1fa53c4a72631999f6f20c23f418ea6"
     },
     {
       "bytes": 7240,
@@ -820571,5 +820571,5 @@
   "portable_root_references_rewritten": 47655,
   "raw_sec_archives_included": false,
   "schema_version": 1,
-  "total_bytes": 2383074477
+  "total_bytes": 2383074475
 }
