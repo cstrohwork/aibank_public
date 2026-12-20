@@ -13,9 +13,9 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
-      "bytes": 5344,
+      "bytes": 5343,
       "path": "CapitalSignal/data/history/status.json",
-      "sha256": "2e315689a230b5edf513b6d0712d318b0ad7a0dffc602166e1fbf8e9736cfb90"
+      "sha256": "13424d0fa4d3ff4f1455055d610c857c73277b8ef75bff9ea2354ba3837d4352"
     },
     {
       "bytes": 136,
@@ -138115,22 +138115,22 @@
     {
       "bytes": 107313,
       "path": "CapitalSignal/data/fundamentals/filed_statements/0000064040.json",
-      "sha256": "d155a535b41be22f5176d988ba255dce0a1c00e1ca7708b6e8703be68799ac03"
+      "sha256": "fc461d361ffb00464d22c8775752689f5d19346cfe53c95baf26d2bdf1dabd13"
     },
     {
       "bytes": 93836,
       "path": "CapitalSignal/data/fundamentals/filed_statements/0000320193.json",
-      "sha256": "1573891627483a4b48e4b88c17cf575eb8a331ddf519c5c0525840016b499a2d"
+      "sha256": "c47aa342254b6e5b9071270edc6e4642d635c80e8d1a63ace61c12d1e6147002"
     },
     {
       "bytes": 92092,
       "path": "CapitalSignal/data/fundamentals/filed_statements/0001045810.json",
-      "sha256": "a2b30f750d92f42056a002930744613f43e7a78ade254cf1a53a4b1648effdf4"
+      "sha256": "19d09544376fafe27f30c4a7ea84948883c906d383a85f41d73fc7dcb040fd30"
     },
     {
       "bytes": 126414,
       "path": "CapitalSignal/data/fundamentals/filed_statements/0001418135.json",
-      "sha256": "5471a75b90564b4fcec6fd8b1c92455d467b5a0b19d00a37014c0efc4c10a920"
+      "sha256": "f99484dcf7a8ad1c2cdf0beebf038dd8ba2e6d9307bac956edee61997409754f"
     },
     {
       "bytes": 15610,
@@ -151118,9 +151118,9 @@
       "sha256": "94c7fb9720495c8d49267d83216b4209ffca86b94f9fdc851353952313a1d428"
     },
     {
-      "bytes": 7292,
+      "bytes": 7293,
       "path": "CapitalSignal/data/fundamentals/status.json",
-      "sha256": "d82e777fb8bd5954e15579947cf55d68e1fa53c4a72631999f6f20c23f418ea6"
+      "sha256": "e233ef8e1cb7c01672288771de242af3481681225b0a4ea34c0bc84e93179916"
     },
     {
       "bytes": 7240,
