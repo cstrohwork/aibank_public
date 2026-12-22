@@ -171843,9 +171843,9 @@
       "sha256": "1227931cd8b7486adbe2aeab48ad1fdf656db04e05e50d6b25bd3e023b08537f"
     },
     {
-      "bytes": 2064988,
+      "bytes": 2065435,
       "path": "CapitalSignal/data/fundamentals/read_projection/manifest.json",
-      "sha256": "6a23c07fa7acf80cf724d344af3aa893b387901977492f5630a4134e139091ca"
+      "sha256": "de6a033d40a9f5e1ed3beef3bb1e06cac1fabf955620460141888a7e663f819e"
     },
     {
       "bytes": 28284,
@@ -841306,5 +841306,5 @@
   "portable_root_references_rewritten": 47676,
   "raw_sec_archives_included": false,
   "schema_version": 1,
-  "total_bytes": 2778795451
+  "total_bytes": 2778795898
 }
