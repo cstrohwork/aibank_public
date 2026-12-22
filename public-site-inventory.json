@@ -13,9 +13,9 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
-      "bytes": 5356,
+      "bytes": 5612,
       "path": "CapitalSignal/data/history/status.json",
-      "sha256": "7e4af52ee4d04c1737fee57abff06b8a4976c69264ef014a4b699872b22a7bb3"
+      "sha256": "352bff301e5e749440fc1ee774bc6533ece58a1bc0d9f0bc1ff82f6903d5979b"
     },
     {
       "bytes": 136,
@@ -138115,22 +138115,22 @@
     {
       "bytes": 107313,
       "path": "CapitalSignal/data/fundamentals/filed_statements/0000064040.json",
-      "sha256": "bcbd72f3ce270aab217d0b079ac9592f7f39e81b4b4f203fbd52d5bc29b38eb2"
+      "sha256": "233b8177961d218816907b12a1f8359f8fa5b6b4f999eba1e9788dc7c5b04470"
     },
     {
       "bytes": 93836,
       "path": "CapitalSignal/data/fundamentals/filed_statements/0000320193.json",
-      "sha256": "6c0099ccab00c0b56f4d459985749447e3fca9609af4acfc8aa500e6e7d92b1c"
+      "sha256": "6cca3e88c76a1caa16dc0871ce073267011d53799e1c461c9e2d79555bf09db1"
     },
     {
       "bytes": 92092,
       "path": "CapitalSignal/data/fundamentals/filed_statements/0001045810.json",
-      "sha256": "981eab3d5a77fe6fc442149ca34769f7fcdf16c8760c731f53278193e4dd5ce2"
+      "sha256": "902de89c59bfa4df746bff0f8bca85ce71e2b5403d324e6edcd39cba54312329"
     },
     {
       "bytes": 126414,
       "path": "CapitalSignal/data/fundamentals/filed_statements/0001418135.json",
-      "sha256": "b8d70d36f4d61a6c72394d5b27a7bc33ed04bec3160a3e1b1f647ae39a18c722"
+      "sha256": "d6a7528a67601c8abedf30ee1d4588da198596ea4207170dca715b4128f4f2e4"
     },
     {
       "bytes": 15610,
@@ -151118,9 +151118,9 @@
       "sha256": "94c7fb9720495c8d49267d83216b4209ffca86b94f9fdc851353952313a1d428"
     },
     {
-      "bytes": 7294,
+      "bytes": 7292,
       "path": "CapitalSignal/data/fundamentals/status.json",
-      "sha256": "4300f2560409a9e322c461fb8dfb5173ad15cceec88c2f62cb1a2b35882fdf9c"
+      "sha256": "befc2b7dbc8f0436f05db43bd4ccf45fb61f3cc42b6721fd36c92a809f4867f6"
     },
     {
       "bytes": 7240,
@@ -820571,5 +820571,5 @@
   "portable_root_references_rewritten": 47674,
   "raw_sec_archives_included": false,
   "schema_version": 1,
-  "total_bytes": 2383076623
+  "total_bytes": 2383076877
 }
