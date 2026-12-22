@@ -165038,9 +165038,9 @@
       "sha256": "5b49bff54d6713d5bc14ce6512f8fa2e744fe90b7b0e8b601c371a8df008aa02"
     },
     {
-      "bytes": 30162,
+      "bytes": 30163,
       "path": "CapitalSignal/fundamentals/workspace.js",
-      "sha256": "13fdcf64a1a7ae7bc7f3ecd7097af346dde69c0452b6e51f2c259b24c16b7855"
+      "sha256": "f568cbd731d03cf704a8a81bca9b11273bbece9d0893be00a7e5106a1f37d7e4"
     },
     {
       "bytes": 9061,
@@ -165123,9 +165123,9 @@
       "sha256": "5fa195dd916a89bf45b841a3ce5f2b150b1f4b4ec9e0259138dadbaa51f0b6ab"
     },
     {
-      "bytes": 10334,
+      "bytes": 47670,
       "path": "CapitalSignal/ownership/market.html",
-      "sha256": "b6d7bfa44976ea4979f53f5ed519ae812405a02c61bffb730c0fa493000afd4c"
+      "sha256": "c4c02bdf576bffef6b92f02e06a5d74242c77a68d7da61a22732b08adaa3009b"
     },
     {
       "bytes": 11451,
@@ -834486,5 +834486,5 @@
   "portable_root_references_rewritten": 47676,
   "raw_sec_archives_included": false,
   "schema_version": 1,
-  "total_bytes": 2630455854
+  "total_bytes": 2630493191
 }
