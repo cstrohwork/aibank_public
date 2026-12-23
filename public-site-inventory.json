@@ -13,9 +13,9 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
-      "bytes": 5610,
+      "bytes": 6254,
       "path": "CapitalSignal/data/history/status.json",
-      "sha256": "8d6de8d30092059e7d8c6ee05fad863351c4a42d4512155f2c05b478395980e5"
+      "sha256": "1f14b04ef162faff084183d79e9774a4887c197a7f00d55d06dd5d589e457344"
     },
     {
       "bytes": 136,
@@ -850013,9 +850013,9 @@
       "sha256": "f5312fe7bd4e38da0bed2b8483b46a003e4fb4f20a0fd532d6ba04d84ecc7501"
     },
     {
-      "bytes": 88260,
+      "bytes": 101468,
       "path": "CapitalSignal/workerdashboard/index.html",
-      "sha256": "b84df23c4220f1f95cbf98444c28049bd9621a8cf34bb8e4a26d3f1d2d8ba384"
+      "sha256": "c903ab076eee54d9b11183f1a65d02d7935648e42e75678173a080a96401aec7"
     },
     {
       "bytes": 43999,
@@ -850026,5 +850026,5 @@
   "portable_root_references_rewritten": 47676,
   "raw_sec_archives_included": false,
   "schema_version": 1,
-  "total_bytes": 2936474271
+  "total_bytes": 2936488123
 }
