@@ -15,7 +15,7 @@
     {
       "bytes": 5361,
       "path": "CapitalSignal/data/history/status.json",
-      "sha256": "a6b03375461c87b781870771d4e39763a9bfa22b89e616891fa5d58f13314187"
+      "sha256": "34502af9d695fc26d7e5571297b8faaccd50bf3ab725b3aa606fc63fa44518be"
     },
     {
       "bytes": 136,
@@ -850015,7 +850015,7 @@
     {
       "bytes": 102405,
       "path": "CapitalSignal/workerdashboard/index.html",
-      "sha256": "5c24860b59cf4447dffd6d3fa9f03deb98c4c86ca87939f40ccabc2207e8a82c"
+      "sha256": "9087e8af4cb0c49998b6407d7c40d14244a269a42c47c2afca8a1f92a113351b"
     },
     {
       "bytes": 43999,
