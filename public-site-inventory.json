@@ -850013,9 +850013,9 @@
       "sha256": "f5312fe7bd4e38da0bed2b8483b46a003e4fb4f20a0fd532d6ba04d84ecc7501"
     },
     {
-      "bytes": 114149,
+      "bytes": 114296,
       "path": "CapitalSignal/workerdashboard/index.html",
-      "sha256": "488af852b8567f23a6e4482f90409534bda625d3a48e5b60e38bba61649f248c"
+      "sha256": "f7c35ec2cfa92371e85b8a9681ff0ca708095a4ec58bcf7464a807db594ad260"
     },
     {
       "bytes": 43999,
@@ -850026,5 +850026,5 @@
   "portable_root_references_rewritten": 47676,
   "raw_sec_archives_included": false,
   "schema_version": 1,
-  "total_bytes": 2936497069
+  "total_bytes": 2936497216
 }
