@@ -138115,22 +138115,22 @@
     {
       "bytes": 187094,
       "path": "CapitalSignal/data/fundamentals/filed_statements/0000064040.json",
-      "sha256": "7341f447947f6e07de8823977ef50871dae108f433b5a359cf68afa0c077270e"
+      "sha256": "2682ac2d730d6ca06d2cb9dcbe15acd94cb47d7123425679d84626f85e78e671"
     },
     {
       "bytes": 182839,
       "path": "CapitalSignal/data/fundamentals/filed_statements/0000320193.json",
-      "sha256": "f902c577d6554fd40bba31d4fe48ea5e0a1f6bc442b574d5c833f362e8e7dad8"
+      "sha256": "b410ce57b3c31b825888b8c0f1328d53c1732289937ea0466f0a33c5e16617cd"
     },
     {
       "bytes": 180618,
       "path": "CapitalSignal/data/fundamentals/filed_statements/0001045810.json",
-      "sha256": "cc67f37ba560e3352c4379e8955b8b01ad38f3849e6a7d48a1c18f8ec707def2"
+      "sha256": "dad6debaa96f4109a0643976abb2e5cc5f0a345106d1fd20a25683eccdd1de9e"
     },
     {
       "bytes": 204512,
       "path": "CapitalSignal/data/fundamentals/filed_statements/0001418135.json",
-      "sha256": "aae8f2c26ddde1f6e521ec369424d062033a937bc4022c6e84058f3cbd109ad6"
+      "sha256": "921dfcefdf347d29b321246883be55ce56c797fae9c94c909ffb3de402b0b7f9"
     },
     {
       "bytes": 15610,
@@ -180568,9 +180568,9 @@
       "sha256": "d1eea06d0e255407a36da7f26e393197603a8141e35d9032b16cd5cc5d5d0697"
     },
     {
-      "bytes": 9651,
+      "bytes": 9366,
       "path": "CapitalSignal/data/fundamentals/status.json",
-      "sha256": "5e7c1dbd7889369a9df1cf006c6cde364b61e3c86a353e4f86611a2d260e078a"
+      "sha256": "560b43931ec1b92280379736730e40941994da1058c427419b536fe229b1c505"
     },
     {
       "bytes": 9783,
@@ -850026,5 +850026,5 @@
   "portable_root_references_rewritten": 47676,
   "raw_sec_archives_included": false,
   "schema_version": 1,
-  "total_bytes": 2936498072
+  "total_bytes": 2936497787
 }
