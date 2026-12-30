@@ -138115,22 +138115,22 @@
     {
       "bytes": 187094,
       "path": "CapitalSignal/data/fundamentals/filed_statements/0000064040.json",
-      "sha256": "2682ac2d730d6ca06d2cb9dcbe15acd94cb47d7123425679d84626f85e78e671"
+      "sha256": "0ec6304a81753c9026e50fad9ad868ecb2afb1d1ad44cf592f310448c159e7c2"
     },
     {
       "bytes": 182839,
       "path": "CapitalSignal/data/fundamentals/filed_statements/0000320193.json",
-      "sha256": "b410ce57b3c31b825888b8c0f1328d53c1732289937ea0466f0a33c5e16617cd"
+      "sha256": "7568648ec83b66a250a01f581aed1e1a5fbc867b7ec3d7d1c14ecfdde16a389b"
     },
     {
       "bytes": 180618,
       "path": "CapitalSignal/data/fundamentals/filed_statements/0001045810.json",
-      "sha256": "dad6debaa96f4109a0643976abb2e5cc5f0a345106d1fd20a25683eccdd1de9e"
+      "sha256": "2417ee95739fa3b16d17796f6b25ed5d46823708e5d8722b17fa6d57c9f18551"
     },
     {
       "bytes": 204512,
       "path": "CapitalSignal/data/fundamentals/filed_statements/0001418135.json",
-      "sha256": "921dfcefdf347d29b321246883be55ce56c797fae9c94c909ffb3de402b0b7f9"
+      "sha256": "7a3bffa437ef4c5902ea25140e3fcbefbf7cd77a6445ee0990bf1df83cca369c"
     },
     {
       "bytes": 15610,
@@ -180570,7 +180570,7 @@
     {
       "bytes": 9366,
       "path": "CapitalSignal/data/fundamentals/status.json",
-      "sha256": "560b43931ec1b92280379736730e40941994da1058c427419b536fe229b1c505"
+      "sha256": "b24650da3f2b859feb5d39274f1dddfa8bbfa2af48e033aa01f7cbdc534ef21e"
     },
     {
       "bytes": 9783,
