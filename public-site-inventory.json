@@ -180663,9 +180663,9 @@
       "sha256": "5fa195dd916a89bf45b841a3ce5f2b150b1f4b4ec9e0259138dadbaa51f0b6ab"
     },
     {
-      "bytes": 48082,
+      "bytes": 50699,
       "path": "CapitalSignal/ownership/market.html",
-      "sha256": "44b6c812f8b1b4c37d6b68dc6be5db6a12e941a6c73ed8b1800bb9915466263f"
+      "sha256": "f8c5c7e43db015e43e5846db6fa2c826f6e6137aba41d0ac642dcf8566dd51fa"
     },
     {
       "bytes": 11451,
@@ -850026,5 +850026,5 @@
   "portable_root_references_rewritten": 47676,
   "raw_sec_archives_included": false,
   "schema_version": 1,
-  "total_bytes": 2936504580
+  "total_bytes": 2936507197
 }
